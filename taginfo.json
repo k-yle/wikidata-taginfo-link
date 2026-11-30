@@ -2413,13 +2413,6 @@
     {
       "key": "boundary",
       "value": "administrative",
-      "description": "[Q12239266] Harub",
-      "doc_url": "http://www.wikidata.org/entity/Q12239266#P1282",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Saudi%20Arabia.svg"
-    },
-    {
-      "key": "boundary",
-      "value": "administrative",
       "description": "[Q56061] administrative territorial entity",
       "doc_url": "http://www.wikidata.org/entity/Q56061#P1282"
     },
@@ -2446,6 +2439,12 @@
       "value": "disputed",
       "description": "[Q15239622] disputed territory",
       "doc_url": "http://www.wikidata.org/entity/Q15239622#P1282"
+    },
+    {
+      "key": "boundary",
+      "value": "forest_planning",
+      "description": "[Q142342592] forest planning district",
+      "doc_url": "http://www.wikidata.org/entity/Q142342592#P1282"
     },
     {
       "key": "boundary",
@@ -5083,7 +5082,7 @@
       "key": "contact:facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
     },
     {
       "key": "contact:fax",
@@ -8514,7 +8513,7 @@
       "key": "facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
     },
     {
       "key": "faculty",
@@ -17832,6 +17831,12 @@
     },
     {
       "key": "network",
+      "value": "US:MI:Pure_Michigan",
+      "description": "[Q2351030] Pure Michigan Byway",
+      "doc_url": "http://www.wikidata.org/entity/Q2351030#P1282"
+    },
+    {
+      "key": "network",
       "value": "US:MN",
       "description": "[Q98601319] Minnesota state highways",
       "doc_url": "http://www.wikidata.org/entity/Q98601319#P1282"
@@ -18317,6 +18322,12 @@
       "value": "US:OH:MED",
       "description": "[Q99646960] Medina County routes",
       "doc_url": "http://www.wikidata.org/entity/Q99646960#P1282"
+    },
+    {
+      "key": "network",
+      "value": "US:OH:MEG",
+      "description": "[Q142338900] Meigs County roads",
+      "doc_url": "http://www.wikidata.org/entity/Q142338900#P1282"
     },
     {
       "key": "network",
@@ -20022,6 +20033,12 @@
       "value": "district",
       "description": "[Q1065118] Municipal district",
       "doc_url": "http://www.wikidata.org/entity/Q1065118#P1282"
+    },
+    {
+      "key": "place:CN",
+      "value": "NETDZ",
+      "description": "[Q1073535] China National Economic and Technological Development Zone",
+      "doc_url": "http://www.wikidata.org/entity/Q1073535#P1282"
     },
     {
       "key": "place:CN",
@@ -24980,7 +24997,7 @@
     {
       "key": "shop",
       "value": "mobile_phone",
-      "description": "[Q47516435] mobile phone repair shop",
+      "description": "[Q47516435] mobile phone shop",
       "doc_url": "http://www.wikidata.org/entity/Q47516435#P1282"
     },
     {
@@ -28252,7 +28269,7 @@
     },
     {
       "key": "waste",
-      "description": "[Q45701] Garbage",
+      "description": "[Q45701] waste",
       "doc_url": "http://www.wikidata.org/entity/Q45701#P13786"
     },
     {
