@@ -1695,9 +1695,21 @@
       "doc_url": "http://www.wikidata.org/entity/Q483501#P13786"
     },
     {
+      "key": "artist_name",
+      "value": "Kolodko Mihály",
+      "description": "[Q56525284] Mykhailo Kolodko",
+      "doc_url": "http://www.wikidata.org/entity/Q56525284#P1282"
+    },
+    {
       "key": "artist:wikidata",
       "description": "[P170] creator",
       "doc_url": "http://www.wikidata.org/entity/P170#P13786"
+    },
+    {
+      "key": "artist:wikidata",
+      "value": "Q56525284",
+      "description": "[Q56525284] Mykhailo Kolodko",
+      "doc_url": "http://www.wikidata.org/entity/Q56525284#P1282"
     },
     {
       "key": "artwork_subject",
@@ -2624,12 +2636,6 @@
       "description": "[Q145614] Magyar Posta",
       "doc_url": "http://www.wikidata.org/entity/Q145614#P1282",
       "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Magyar%20Posta%20logo.svg"
-    },
-    {
-      "key": "brand",
-      "value": "asdf",
-      "description": "[Q4115189] مجلة كلية القانون والعلوم السياسية",
-      "doc_url": "http://www.wikidata.org/entity/Q4115189#P1282"
     },
     {
       "key": "brand",
@@ -14032,7 +14038,7 @@
     {
       "key": "memorial",
       "value": "plaque",
-      "description": "[Q721747] commemorative inscription",
+      "description": "[Q721747] commemorative plaque",
       "doc_url": "http://www.wikidata.org/entity/Q721747#P1282"
     },
     {
@@ -15350,7 +15356,7 @@
     {
       "key": "network",
       "value": "BR:AC",
-      "description": "[Q142277309] state highway of Acre",
+      "description": "[Q142277309] rodovia estadual do Acre",
       "doc_url": "http://www.wikidata.org/entity/Q142277309#P1282"
     },
     {
@@ -15482,7 +15488,7 @@
     {
       "key": "network",
       "value": "BR:RS",
-      "description": "[Q142277217] state highway of Rio Grande do Sul",
+      "description": "[Q142277217] rodovia estadual do Rio Grande do Sul",
       "doc_url": "http://www.wikidata.org/entity/Q142277217#P1282"
     },
     {
