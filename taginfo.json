@@ -175,9 +175,50 @@
     },
     {
       "key": "admin_type:CN",
+      "description": "[Q50231] administrative territorial entity of the People's Republic of China",
+      "doc_url": "http://www.wikidata.org/entity/Q50231#P13786"
+    },
+    {
+      "key": "admin_type:CN",
+      "value": "district",
+      "description": "[Q1065118] Municipal district",
+      "doc_url": "http://www.wikidata.org/entity/Q1065118#P1282"
+    },
+    {
+      "key": "admin_type:CN",
+      "value": "EDZ",
+      "description": "[Q24840980] Chinese Economic Development Zone",
+      "doc_url": "http://www.wikidata.org/entity/Q24840980#P1282"
+    },
+    {
+      "key": "admin_type:CN",
+      "value": "NETDZ",
+      "description": "[Q1073535] China National Economic and Technological Development Zone",
+      "doc_url": "http://www.wikidata.org/entity/Q1073535#P1282"
+    },
+    {
+      "key": "admin_type:CN",
       "value": "subdistrict",
       "description": "[Q986065] subdistrict in China",
       "doc_url": "http://www.wikidata.org/entity/Q986065#P1282"
+    },
+    {
+      "key": "admin_type:CN",
+      "value": "town",
+      "description": "[Q735428] town of China",
+      "doc_url": "http://www.wikidata.org/entity/Q735428#P1282"
+    },
+    {
+      "key": "admin_type:CN",
+      "value": "township",
+      "description": "[Q1500350] township of China",
+      "doc_url": "http://www.wikidata.org/entity/Q1500350#P1282"
+    },
+    {
+      "key": "admin_type:CN",
+      "value": "village",
+      "description": "[Q13100073] village of the People's Republic of China",
+      "doc_url": "http://www.wikidata.org/entity/Q13100073#P1282"
     },
     {
       "key": "advertising",
@@ -6756,7 +6797,7 @@
       "value": "assyrian",
       "description": "[Q203179] Assyrian Church of the East",
       "doc_url": "http://www.wikidata.org/entity/Q203179#P1282",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Assyrian%20Church%20of%20the%20East%20emblem.png"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Emblem%20Assyrische%20des%20Ostens.png"
     },
     {
       "key": "denomination",
@@ -8519,7 +8560,7 @@
       "key": "facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
     },
     {
       "key": "faculty",
@@ -15356,7 +15397,7 @@
     {
       "key": "network",
       "value": "BR:AC",
-      "description": "[Q142277309] rodovia estadual do Acre",
+      "description": "[Q142277309] state highway of Acre",
       "doc_url": "http://www.wikidata.org/entity/Q142277309#P1282"
     },
     {
@@ -15488,7 +15529,7 @@
     {
       "key": "network",
       "value": "BR:RS",
-      "description": "[Q142277217] rodovia estadual do Rio Grande do Sul",
+      "description": "[Q142277217] state highway of Rio Grande do Sul",
       "doc_url": "http://www.wikidata.org/entity/Q142277217#P1282"
     },
     {
@@ -20036,15 +20077,33 @@
     },
     {
       "key": "place:CN",
+      "value": "CNHTIDZ",
+      "description": "[Q10926062] HTIDZ",
+      "doc_url": "http://www.wikidata.org/entity/Q10926062#P1282"
+    },
+    {
+      "key": "place:CN",
       "value": "district",
       "description": "[Q1065118] Municipal district",
       "doc_url": "http://www.wikidata.org/entity/Q1065118#P1282"
     },
     {
       "key": "place:CN",
+      "value": "EDZ",
+      "description": "[Q24840980] Chinese Economic Development Zone",
+      "doc_url": "http://www.wikidata.org/entity/Q24840980#P1282"
+    },
+    {
+      "key": "place:CN",
       "value": "NETDZ",
       "description": "[Q1073535] China National Economic and Technological Development Zone",
       "doc_url": "http://www.wikidata.org/entity/Q1073535#P1282"
+    },
+    {
+      "key": "place:CN",
+      "value": "new_area",
+      "description": "[Q106342591] xīn qū",
+      "doc_url": "http://www.wikidata.org/entity/Q106342591#P1282"
     },
     {
       "key": "place:CN",
