@@ -9581,18 +9581,6 @@
       "doc_url": "http://www.wikidata.org/entity/Q2743290#P1282"
     },
     {
-      "key": "gtfs:feed",
-      "value": "AU-NSW",
-      "description": "[Q134268812] New South Wales GTFS Feed",
-      "doc_url": "http://www.wikidata.org/entity/Q134268812#P1282"
-    },
-    {
-      "key": "gtfs:feed",
-      "value": "NZ-AKL",
-      "description": "[Q134251700] Auckland GTFS Feed",
-      "doc_url": "http://www.wikidata.org/entity/Q134251700#P1282"
-    },
-    {
       "key": "hairdresser",
       "value": "barber",
       "description": "[Q21980641] barbershop",
@@ -9910,7 +9898,7 @@
     {
       "key": "healthcare:speciality",
       "value": "infectious_diseases",
-      "description": "[Q788926] infectious diseases",
+      "description": "[Q788926] infectious diseases medicine",
       "doc_url": "http://www.wikidata.org/entity/Q788926#P1282"
     },
     {
@@ -14079,7 +14067,7 @@
     {
       "key": "memorial",
       "value": "plaque",
-      "description": "[Q721747] commemorative plaque",
+      "description": "[Q721747] commemorative inscription",
       "doc_url": "http://www.wikidata.org/entity/Q721747#P1282"
     },
     {
