@@ -14067,7 +14067,7 @@
     {
       "key": "memorial",
       "value": "plaque",
-      "description": "[Q721747] commemorative inscription",
+      "description": "[Q721747] commemorative plaque",
       "doc_url": "http://www.wikidata.org/entity/Q721747#P1282"
     },
     {
@@ -20057,6 +20057,12 @@
       "value": "ski_jump",
       "description": "[Q1109069] ski jumping hill",
       "doc_url": "http://www.wikidata.org/entity/Q1109069#P1282"
+    },
+    {
+      "key": "place_of_worship",
+      "value": "mass_rock",
+      "description": "[Q1907312] mass rock",
+      "doc_url": "http://www.wikidata.org/entity/Q1907312#P1282"
     },
     {
       "key": "place:CN",
