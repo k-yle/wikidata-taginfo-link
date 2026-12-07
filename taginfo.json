@@ -2672,6 +2672,13 @@
       "doc_url": "http://www.wikidata.org/entity/Q16971969#P1282"
     },
     {
+      "key": "brand:wikidata",
+      "value": "Q610492",
+      "description": "[Q610492] SPAR",
+      "doc_url": "http://www.wikidata.org/entity/Q610492#P1282",
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Spar-logo.svg"
+    },
+    {
       "key": "brand:wikipedia",
       "value": "hu:Magyar Posta Zrt.",
       "description": "[Q145614] Magyar Posta",
@@ -2683,6 +2690,12 @@
       "value": "ATM Point",
       "description": "[Q141636347] ATM Point",
       "doc_url": "http://www.wikidata.org/entity/Q141636347#P1282"
+    },
+    {
+      "key": "brand",
+      "value": "Bregje",
+      "description": "[Q123302065] Bregje",
+      "doc_url": "http://www.wikidata.org/entity/Q123302065#P1282"
     },
     {
       "key": "brand",
@@ -2789,8 +2802,8 @@
     },
     {
       "key": "brand",
-      "value": "Spar",
-      "description": "[Q610492] Spar",
+      "value": "SPAR",
+      "description": "[Q610492] SPAR",
       "doc_url": "http://www.wikidata.org/entity/Q610492#P1282",
       "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Spar-logo.svg"
     },
@@ -5129,7 +5142,7 @@
       "key": "contact:facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
     },
     {
       "key": "contact:fax",
@@ -6797,7 +6810,7 @@
       "value": "assyrian",
       "description": "[Q203179] Assyrian Church of the East",
       "doc_url": "http://www.wikidata.org/entity/Q203179#P1282",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Emblem%20Assyrische%20des%20Ostens.png"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Assyrian%20Church%20of%20the%20East%20emblem.png"
     },
     {
       "key": "denomination",
@@ -28489,6 +28502,12 @@
       "value": "security_lock",
       "description": "[Q24853940] flood barrier",
       "doc_url": "http://www.wikidata.org/entity/Q24853940#P1282"
+    },
+    {
+      "key": "waterway",
+      "value": "stream",
+      "description": "[Q47521] stream",
+      "doc_url": "http://www.wikidata.org/entity/Q47521#P1282"
     },
     {
       "key": "waterway",
