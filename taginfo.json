@@ -8573,7 +8573,7 @@
       "key": "facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
     },
     {
       "key": "faculty",
@@ -13864,6 +13864,12 @@
       "value": "epoxy",
       "description": "[Q143983] epoxy resins",
       "doc_url": "http://www.wikidata.org/entity/Q143983#P1282"
+    },
+    {
+      "key": "material",
+      "value": "fiberglass",
+      "description": "[Q7224880] fiberglass",
+      "doc_url": "http://www.wikidata.org/entity/Q7224880#P1282"
     },
     {
       "key": "material",
@@ -23159,7 +23165,7 @@
     },
     {
       "key": "ref:monumentaltrees",
-      "description": "[Q107003167] Monumental Trees",
+      "description": "[Q107003167] MonumentalTrees.com",
       "doc_url": "http://www.wikidata.org/entity/Q107003167#P13786"
     },
     {
@@ -23559,7 +23565,8 @@
       "key": "religion",
       "value": "unitarian_universalist",
       "description": "[Q1622507] Unitarian Universalism",
-      "doc_url": "http://www.wikidata.org/entity/Q1622507#P1282"
+      "doc_url": "http://www.wikidata.org/entity/Q1622507#P1282",
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Flaming%20Chalice.svg"
     },
     {
       "key": "religion",
