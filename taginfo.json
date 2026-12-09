@@ -2339,6 +2339,11 @@
       "doc_url": "http://www.wikidata.org/entity/Q57596082#P1282"
     },
     {
+      "key": "bicycle:recumbent",
+      "description": "[Q750483] recumbent bicycle",
+      "doc_url": "http://www.wikidata.org/entity/Q750483#P13786"
+    },
+    {
       "key": "bicycle",
       "value": "designated",
       "description": "[Q125101202] cycle navi mark",
@@ -5142,7 +5147,7 @@
       "key": "contact:facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
     },
     {
       "key": "contact:fax",
@@ -8573,7 +8578,7 @@
       "key": "facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
     },
     {
       "key": "faculty",
@@ -24260,6 +24265,11 @@
       "key": "service",
       "description": "[Q7406919] service",
       "doc_url": "http://www.wikidata.org/entity/Q7406919#P13786"
+    },
+    {
+      "key": "service:bicycle:recumbent",
+      "description": "[Q750483] recumbent bicycle",
+      "doc_url": "http://www.wikidata.org/entity/Q750483#P13786"
     },
     {
       "key": "service:bicycle:repair",
