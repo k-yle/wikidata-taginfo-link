@@ -14091,7 +14091,7 @@
     {
       "key": "memorial",
       "value": "plaque",
-      "description": "[Q721747] commemorative plaque",
+      "description": "[Q721747] commemorative inscription",
       "doc_url": "http://www.wikidata.org/entity/Q721747#P1282"
     },
     {
@@ -17371,6 +17371,12 @@
     },
     {
       "key": "network",
+      "value": "SA:JED",
+      "description": "[Q142464549] municipal routes of Jeddah",
+      "doc_url": "http://www.wikidata.org/entity/Q142464549#P1282"
+    },
+    {
+      "key": "network",
       "value": "San_Martín",
       "description": "[Q2962338] Ferrocarril General San Martín",
       "doc_url": "http://www.wikidata.org/entity/Q2962338#P1282"
@@ -19953,6 +19959,12 @@
       "value": "hybrid",
       "description": "[Q438746] alternative education",
       "doc_url": "http://www.wikidata.org/entity/Q438746#P1282"
+    },
+    {
+      "key": "pedagogy",
+      "value": "kōhanga_reo",
+      "description": "[Q110402900] Māori curriculum and pedagogy",
+      "doc_url": "http://www.wikidata.org/entity/Q110402900#P1282"
     },
     {
       "key": "pedagogy",
@@ -23295,6 +23307,11 @@
       "doc_url": "http://www.wikidata.org/entity/P14545#P13786"
     },
     {
+      "key": "ref:streetartcities",
+      "description": "[P15078] Street Art Cities marker ID",
+      "doc_url": "http://www.wikidata.org/entity/P15078#P13786"
+    },
+    {
       "key": "ref:swetrails",
       "description": "[P11929] Swetrails route ID",
       "doc_url": "http://www.wikidata.org/entity/P11929#P13786"
@@ -25086,7 +25103,7 @@
     {
       "key": "shop",
       "value": "mobile_phone",
-      "description": "[Q47516435] mobile phone shop",
+      "description": "[Q47516435] mobile phone repair shop",
       "doc_url": "http://www.wikidata.org/entity/Q47516435#P1282"
     },
     {
