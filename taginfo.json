@@ -9451,6 +9451,12 @@
     {
       "key": "government",
       "value": "culture",
+      "description": "[Q1188075] office for the preservation of historical monuments",
+      "doc_url": "http://www.wikidata.org/entity/Q1188075#P1282"
+    },
+    {
+      "key": "government",
+      "value": "culture",
       "description": "[Q3152824] cultural institution",
       "doc_url": "http://www.wikidata.org/entity/Q3152824#P1282"
     },
@@ -17374,6 +17380,12 @@
       "value": "SA:JED",
       "description": "[Q142464549] municipal routes of Jeddah",
       "doc_url": "http://www.wikidata.org/entity/Q142464549#P1282"
+    },
+    {
+      "key": "network",
+      "value": "SA:national",
+      "description": "[Q142503034] national routes of Saudi Arabia",
+      "doc_url": "http://www.wikidata.org/entity/Q142503034#P1282"
     },
     {
       "key": "network",
