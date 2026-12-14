@@ -5147,7 +5147,7 @@
       "key": "contact:facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
     },
     {
       "key": "contact:fax",
@@ -8170,6 +8170,11 @@
       "doc_url": "http://www.wikidata.org/entity/P1140#P13786"
     },
     {
+      "key": "ekatte",
+      "description": "[P3990] BG EKATTE place ID",
+      "doc_url": "http://www.wikidata.org/entity/P3990#P13786"
+    },
+    {
       "key": "ele",
       "description": "[P2044] elevation above sea level",
       "doc_url": "http://www.wikidata.org/entity/P2044#P13786"
@@ -8578,7 +8583,7 @@
       "key": "facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
     },
     {
       "key": "faculty",
@@ -9451,12 +9456,6 @@
     {
       "key": "government",
       "value": "culture",
-      "description": "[Q1188075] office for the preservation of historical monuments",
-      "doc_url": "http://www.wikidata.org/entity/Q1188075#P1282"
-    },
-    {
-      "key": "government",
-      "value": "culture",
       "description": "[Q3152824] cultural institution",
       "doc_url": "http://www.wikidata.org/entity/Q3152824#P1282"
     },
@@ -9484,6 +9483,12 @@
       "value": "healthcare",
       "description": "[Q1312371] health department",
       "doc_url": "http://www.wikidata.org/entity/Q1312371#P1282"
+    },
+    {
+      "key": "government",
+      "value": "heritage",
+      "description": "[Q1188075] office for the preservation of historical monuments",
+      "doc_url": "http://www.wikidata.org/entity/Q1188075#P1282"
     },
     {
       "key": "government",
@@ -10348,11 +10353,6 @@
       "key": "heritage",
       "description": "[Q210272] cultural heritage",
       "doc_url": "http://www.wikidata.org/entity/Q210272#P13786"
-    },
-    {
-      "key": "heritage:operator",
-      "description": "[Q1188075] office for the preservation of historical monuments",
-      "doc_url": "http://www.wikidata.org/entity/Q1188075#P13786"
     },
     {
       "key": "heritage:operator",
@@ -14097,7 +14097,7 @@
     {
       "key": "memorial",
       "value": "plaque",
-      "description": "[Q721747] commemorative inscription",
+      "description": "[Q721747] commemorative plaque",
       "doc_url": "http://www.wikidata.org/entity/Q721747#P1282"
     },
     {
@@ -14617,7 +14617,7 @@
     },
     {
       "key": "name:ang",
-      "description": "[Q42365] Old English",
+      "description": "[Q42365] Ænglisc",
       "doc_url": "http://www.wikidata.org/entity/Q42365#P13786"
     },
     {
@@ -15415,7 +15415,7 @@
     {
       "key": "network",
       "value": "BR:AC",
-      "description": "[Q142277309] state highway of Acre",
+      "description": "[Q142277309] rodovia estadual do Acre",
       "doc_url": "http://www.wikidata.org/entity/Q142277309#P1282"
     },
     {
@@ -15547,7 +15547,7 @@
     {
       "key": "network",
       "value": "BR:RS",
-      "description": "[Q142277217] state highway of Rio Grande do Sul",
+      "description": "[Q142277217] rodovia estadual do Rio Grande do Sul",
       "doc_url": "http://www.wikidata.org/entity/Q142277217#P1282"
     },
     {
@@ -20036,6 +20036,12 @@
       "doc_url": "http://www.wikidata.org/entity/Q337912#P1282"
     },
     {
+      "key": "pinterest",
+      "description": "[Q255381] Pinterest",
+      "doc_url": "http://www.wikidata.org/entity/Q255381#P13786",
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pinterest%20Logo%203.svg"
+    },
+    {
       "key": "pipeline",
       "value": "surge_tank",
       "description": "[Q1368524] surge tank",
@@ -23258,12 +23264,6 @@
       "doc_url": "http://www.wikidata.org/entity/P359#P13786"
     },
     {
-      "key": "ref:rce",
-      "description": "[Q916333] Rijksmonument",
-      "doc_url": "http://www.wikidata.org/entity/Q916333#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Monumentenbord-2014.jpg"
-    },
-    {
       "key": "ref:refuges.info",
       "description": "[P10016] Refuges.info ID",
       "doc_url": "http://www.wikidata.org/entity/P10016#P13786"
@@ -25115,7 +25115,7 @@
     {
       "key": "shop",
       "value": "mobile_phone",
-      "description": "[Q47516435] mobile phone repair shop",
+      "description": "[Q47516435] mobile phone shop",
       "doc_url": "http://www.wikidata.org/entity/Q47516435#P1282"
     },
     {
