@@ -2311,6 +2311,12 @@
       "doc_url": "http://www.wikidata.org/entity/Q204776#P13786"
     },
     {
+      "key": "bench:type",
+      "value": "stand_up",
+      "description": "[Q142617186] leaning bench",
+      "doc_url": "http://www.wikidata.org/entity/Q142617186#P1282"
+    },
+    {
       "key": "bicycle",
       "description": "[Q11442] bicycle",
       "doc_url": "http://www.wikidata.org/entity/Q11442#P13786"
@@ -2704,6 +2710,12 @@
     },
     {
       "key": "brand",
+      "value": "Burger Factory",
+      "description": "[Q142618371] Burger Factory",
+      "doc_url": "http://www.wikidata.org/entity/Q142618371#P1282"
+    },
+    {
+      "key": "brand",
       "value": "cafe+co",
       "description": "[Q1025563] café+co",
       "doc_url": "http://www.wikidata.org/entity/Q1025563#P1282",
@@ -2745,7 +2757,8 @@
       "key": "brand",
       "value": "IT - Italian Trattoria",
       "description": "[Q142599707] Italian Trattoria",
-      "doc_url": "http://www.wikidata.org/entity/Q142599707#P1282"
+      "doc_url": "http://www.wikidata.org/entity/Q142599707#P1282",
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Italian%20Tratorria%20restaurant.png"
     },
     {
       "key": "brand",
