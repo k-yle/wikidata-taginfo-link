@@ -2743,6 +2743,12 @@
     },
     {
       "key": "brand",
+      "value": "IT - Italian Trattoria",
+      "description": "[Q142599707] Italian Trattoria",
+      "doc_url": "http://www.wikidata.org/entity/Q142599707#P1282"
+    },
+    {
+      "key": "brand",
       "value": "Kormányablak",
       "description": "[Q140984027] Kormányablak",
       "doc_url": "http://www.wikidata.org/entity/Q140984027#P1282"
@@ -15415,7 +15421,7 @@
     {
       "key": "network",
       "value": "BR:AC",
-      "description": "[Q142277309] rodovia estadual do Acre",
+      "description": "[Q142277309] state highway of Acre",
       "doc_url": "http://www.wikidata.org/entity/Q142277309#P1282"
     },
     {
@@ -15547,7 +15553,7 @@
     {
       "key": "network",
       "value": "BR:RS",
-      "description": "[Q142277217] rodovia estadual do Rio Grande do Sul",
+      "description": "[Q142277217] state highway of Rio Grande do Sul",
       "doc_url": "http://www.wikidata.org/entity/Q142277217#P1282"
     },
     {
