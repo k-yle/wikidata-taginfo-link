@@ -2040,6 +2040,12 @@
     },
     {
       "key": "barrier",
+      "value": "attenuator",
+      "description": "[Q519551] impact attenuator",
+      "doc_url": "http://www.wikidata.org/entity/Q519551#P1282"
+    },
+    {
+      "key": "barrier",
       "value": "berm",
       "description": "[Q81957] berm",
       "doc_url": "http://www.wikidata.org/entity/Q81957#P1282"
@@ -2752,13 +2758,6 @@
       "value": "Herbária",
       "description": "[Q138501611] Herbária",
       "doc_url": "http://www.wikidata.org/entity/Q138501611#P1282"
-    },
-    {
-      "key": "brand",
-      "value": "IT - Italian Trattoria",
-      "description": "[Q142599707] Italian Trattoria",
-      "doc_url": "http://www.wikidata.org/entity/Q142599707#P1282",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Italian%20Tratorria%20restaurant.png"
     },
     {
       "key": "brand",
@@ -4191,6 +4190,12 @@
     },
     {
       "key": "building",
+      "value": "tree_house",
+      "description": "[Q5784194] tree house",
+      "doc_url": "http://www.wikidata.org/entity/Q5784194#P1282"
+    },
+    {
+      "key": "building",
       "value": "triumphal_arch",
       "description": "[Q143912] triumphal arch",
       "doc_url": "http://www.wikidata.org/entity/Q143912#P1282"
@@ -5166,7 +5171,7 @@
       "key": "contact:facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
     },
     {
       "key": "contact:fax",
@@ -8602,7 +8607,7 @@
       "key": "facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
     },
     {
       "key": "faculty",
@@ -17182,6 +17187,19 @@
       "value": "NL:S:Zaanstad",
       "description": "[Q131824584] Zaanstad S-routes",
       "doc_url": "http://www.wikidata.org/entity/Q131824584#P1282"
+    },
+    {
+      "key": "network",
+      "value": "Nomad Car",
+      "description": "[Q142337467] Nomad Car",
+      "doc_url": "http://www.wikidata.org/entity/Q142337467#P1282"
+    },
+    {
+      "key": "network",
+      "value": "Nomad Train",
+      "description": "[Q30740754] Nomad Train",
+      "doc_url": "http://www.wikidata.org/entity/Q30740754#P1282",
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Nomad%20Train.svg"
     },
     {
       "key": "network",
