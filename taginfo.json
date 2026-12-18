@@ -7994,7 +7994,7 @@
     },
     {
       "key": "dog",
-      "description": "[Q144] Canis familiaris",
+      "description": "[Q144] dog",
       "doc_url": "http://www.wikidata.org/entity/Q144#P13786"
     },
     {
@@ -13056,6 +13056,12 @@
       "doc_url": "http://www.wikidata.org/entity/Q2151232#P1282"
     },
     {
+      "key": "localwiki",
+      "description": "[Q17034877] LocalWiki",
+      "doc_url": "http://www.wikidata.org/entity/Q17034877#P13786",
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/LocalWiki%20Logo.svg"
+    },
+    {
       "key": "location",
       "description": "[Q2221906] geographic location",
       "doc_url": "http://www.wikidata.org/entity/Q2221906#P13786"
@@ -13252,12 +13258,6 @@
       "value": "cross",
       "description": "[Q17172602] monumental cross",
       "doc_url": "http://www.wikidata.org/entity/Q17172602#P1282"
-    },
-    {
-      "key": "man_made",
-      "value": "cross",
-      "description": "[Q361665] summit cross",
-      "doc_url": "http://www.wikidata.org/entity/Q361665#P1282"
     },
     {
       "key": "man_made",
@@ -14121,7 +14121,7 @@
     {
       "key": "memorial",
       "value": "plaque",
-      "description": "[Q721747] commemorative plaque",
+      "description": "[Q721747] commemorative inscription",
       "doc_url": "http://www.wikidata.org/entity/Q721747#P1282"
     },
     {
