@@ -2280,7 +2280,7 @@
     {
       "key": "bath:type",
       "value": "onsen",
-      "description": "[Q655311] Onsen",
+      "description": "[Q655311] onsen",
       "doc_url": "http://www.wikidata.org/entity/Q655311#P1282"
     },
     {
@@ -2713,12 +2713,6 @@
       "value": "Bregje",
       "description": "[Q123302065] Bregje",
       "doc_url": "http://www.wikidata.org/entity/Q123302065#P1282"
-    },
-    {
-      "key": "brand",
-      "value": "Burger Factory",
-      "description": "[Q142618371] Burger Factory",
-      "doc_url": "http://www.wikidata.org/entity/Q142618371#P1282"
     },
     {
       "key": "brand",
@@ -10594,7 +10588,7 @@
     {
       "key": "highway",
       "value": "milestone",
-      "description": "[Q13222303] highway location marker",
+      "description": "[Q13222303] kilometre stone",
       "doc_url": "http://www.wikidata.org/entity/Q13222303#P1282"
     },
     {
