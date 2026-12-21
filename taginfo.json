@@ -13756,6 +13756,24 @@
       "doc_url": "http://www.wikidata.org/entity/Q136647886#P1282"
     },
     {
+      "key": "manufacturer:wikidata",
+      "value": "Q142854716",
+      "description": "[Q142854716] Bianchi Industry",
+      "doc_url": "http://www.wikidata.org/entity/Q142854716#P1282"
+    },
+    {
+      "key": "manufacturer:wikidata",
+      "value": "Q56326830",
+      "description": "[Q56326830] SandenVendo Europe S.p.A.",
+      "doc_url": "http://www.wikidata.org/entity/Q56326830#P1282"
+    },
+    {
+      "key": "manufacturer",
+      "value": "Bianchi Industry S.p.A.",
+      "description": "[Q142854716] Bianchi Industry",
+      "doc_url": "http://www.wikidata.org/entity/Q142854716#P1282"
+    },
+    {
       "key": "manufacturer",
       "value": "Hawle_Kft.",
       "description": "[Q124537996] HAWLE Kft.",
@@ -13766,6 +13784,12 @@
       "value": "Mohácsi Vasöntöde Kft.",
       "description": "[Q123690248] Mohácsi Vasöntöde",
       "doc_url": "http://www.wikidata.org/entity/Q123690248#P1282"
+    },
+    {
+      "key": "manufacturer",
+      "value": "SandenVendo Europe S.p.A.",
+      "description": "[Q56326830] SandenVendo Europe S.p.A.",
+      "doc_url": "http://www.wikidata.org/entity/Q56326830#P1282"
     },
     {
       "key": "manufacturer",
@@ -14309,10 +14333,22 @@
       "doc_url": "http://www.wikidata.org/entity/Q10929058#P13786"
     },
     {
+      "key": "model:wikidata",
+      "value": "Q125475032",
+      "description": "[Q125475032] Skidata Easy.Cash",
+      "doc_url": "http://www.wikidata.org/entity/Q125475032#P1282"
+    },
+    {
       "key": "model",
       "value": "EK87-00",
       "description": "[Q139929142] EK8700",
       "doc_url": "http://www.wikidata.org/entity/Q139929142#P1282"
+    },
+    {
+      "key": "model",
+      "value": "SkiData Easy.Cash",
+      "description": "[Q125475032] Skidata Easy.Cash",
+      "doc_url": "http://www.wikidata.org/entity/Q125475032#P1282"
     },
     {
       "key": "MOE:id",
@@ -15433,7 +15469,7 @@
     {
       "key": "network",
       "value": "BR:AC",
-      "description": "[Q142277309] state highway of Acre",
+      "description": "[Q142277309] rodovia estadual do Acre",
       "doc_url": "http://www.wikidata.org/entity/Q142277309#P1282"
     },
     {
@@ -15565,7 +15601,7 @@
     {
       "key": "network",
       "value": "BR:RS",
-      "description": "[Q142277217] state highway of Rio Grande do Sul",
+      "description": "[Q142277217] rodovia estadual do Rio Grande do Sul",
       "doc_url": "http://www.wikidata.org/entity/Q142277217#P1282"
     },
     {
@@ -15597,6 +15633,30 @@
       "value": "by:national",
       "description": "[Q115977466] highways in Belarus",
       "doc_url": "http://www.wikidata.org/entity/Q115977466#P1282"
+    },
+    {
+      "key": "network",
+      "value": "BZ:A",
+      "description": "[Q142856303] Forest Department of Belize",
+      "doc_url": "http://www.wikidata.org/entity/Q142856303#P1282"
+    },
+    {
+      "key": "network",
+      "value": "BZ:AR",
+      "description": "[Q142856263] Arterial Routes in Belize",
+      "doc_url": "http://www.wikidata.org/entity/Q142856263#P1282"
+    },
+    {
+      "key": "network",
+      "value": "BZ:D",
+      "description": "[Q142856225] Distributor Roads in Belize",
+      "doc_url": "http://www.wikidata.org/entity/Q142856225#P1282"
+    },
+    {
+      "key": "network",
+      "value": "BZ:F",
+      "description": "[Q137588790] Feeder Roads in Belize",
+      "doc_url": "http://www.wikidata.org/entity/Q137588790#P1282"
     },
     {
       "key": "network",
@@ -17181,19 +17241,6 @@
       "value": "NL:S:Zaanstad",
       "description": "[Q131824584] Zaanstad S-routes",
       "doc_url": "http://www.wikidata.org/entity/Q131824584#P1282"
-    },
-    {
-      "key": "network",
-      "value": "Nomad Car",
-      "description": "[Q142337467] Nomad Car",
-      "doc_url": "http://www.wikidata.org/entity/Q142337467#P1282"
-    },
-    {
-      "key": "network",
-      "value": "Nomad Train",
-      "description": "[Q30740754] Nomad Train",
-      "doc_url": "http://www.wikidata.org/entity/Q30740754#P1282",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Nomad%20Train.svg"
     },
     {
       "key": "network",
