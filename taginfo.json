@@ -653,7 +653,7 @@
     {
       "key": "amenity",
       "value": "chair",
-      "description": "[Q15026] chair",
+      "description": "[Q15026] Chair",
       "doc_url": "http://www.wikidata.org/entity/Q15026#P1282"
     },
     {
@@ -1433,7 +1433,7 @@
     {
       "key": "amenity",
       "value": "stool",
-      "description": "[Q15026] chair",
+      "description": "[Q15026] Chair",
       "doc_url": "http://www.wikidata.org/entity/Q15026#P1282"
     },
     {
@@ -5165,7 +5165,7 @@
       "key": "contact:facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
     },
     {
       "key": "contact:fax",
@@ -6751,6 +6751,18 @@
       "key": "delivery:covid19",
       "description": "[Q81068910] COVID-19 pandemic",
       "doc_url": "http://www.wikidata.org/entity/Q81068910#P13786"
+    },
+    {
+      "key": "delivery:partner:wikidata",
+      "value": "Q131431491",
+      "description": "[Q131431491] MPL",
+      "doc_url": "http://www.wikidata.org/entity/Q131431491#P1282"
+    },
+    {
+      "key": "delivery:partner",
+      "value": "MPL",
+      "description": "[Q131431491] MPL",
+      "doc_url": "http://www.wikidata.org/entity/Q131431491#P1282"
     },
     {
       "key": "demolished",
@@ -8601,7 +8613,7 @@
       "key": "facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
     },
     {
       "key": "faculty",
@@ -14077,6 +14089,11 @@
       "doc_url": "http://www.wikidata.org/entity/Q5003624#P13786"
     },
     {
+      "key": "memorial:website",
+      "description": "[Q2527998] online memorial",
+      "doc_url": "http://www.wikidata.org/entity/Q2527998#P13786"
+    },
+    {
       "key": "memorial",
       "value": "bench",
       "description": "[Q17140622] memorial bench",
@@ -14139,7 +14156,7 @@
     {
       "key": "memorial",
       "value": "plaque",
-      "description": "[Q721747] commemorative plaque",
+      "description": "[Q721747] commemorative inscription",
       "doc_url": "http://www.wikidata.org/entity/Q721747#P1282"
     },
     {
@@ -15469,7 +15486,7 @@
     {
       "key": "network",
       "value": "BR:AC",
-      "description": "[Q142277309] rodovia estadual do Acre",
+      "description": "[Q142277309] state highway of Acre",
       "doc_url": "http://www.wikidata.org/entity/Q142277309#P1282"
     },
     {
@@ -15601,7 +15618,7 @@
     {
       "key": "network",
       "value": "BR:RS",
-      "description": "[Q142277217] rodovia estadual do Rio Grande do Sul",
+      "description": "[Q142277217] state highway of Rio Grande do Sul",
       "doc_url": "http://www.wikidata.org/entity/Q142277217#P1282"
     },
     {
@@ -19061,8 +19078,8 @@
     {
       "key": "office",
       "value": "courier",
-      "description": "[Q57616098] courier service",
-      "doc_url": "http://www.wikidata.org/entity/Q57616098#P1282"
+      "description": "[Q142865095] courier office",
+      "doc_url": "http://www.wikidata.org/entity/Q142865095#P1282"
     },
     {
       "key": "office",
@@ -22986,6 +23003,11 @@
       "doc_url": "http://www.wikidata.org/entity/P808#P13786"
     },
     {
+      "key": "ref:billiongraves",
+      "description": "[Q37774202] BillionGraves",
+      "doc_url": "http://www.wikidata.org/entity/Q37774202#P13786"
+    },
+    {
       "key": "ref:camptocamp",
       "description": "[P9417] Camptocamp ID",
       "doc_url": "http://www.wikidata.org/entity/P9417#P13786"
@@ -25199,7 +25221,7 @@
     {
       "key": "shop",
       "value": "mobile_phone",
-      "description": "[Q47516435] mobile phone shop",
+      "description": "[Q47516435] mobile phone repair shop",
       "doc_url": "http://www.wikidata.org/entity/Q47516435#P1282"
     },
     {
