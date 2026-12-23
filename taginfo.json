@@ -323,13 +323,19 @@
     {
       "key": "aerodrome:type",
       "value": "balloon_launch",
-      "description": "[Q59388193] balloonport",
-      "doc_url": "http://www.wikidata.org/entity/Q59388193#P1282"
+      "description": "[Q64902524] balloonport",
+      "doc_url": "http://www.wikidata.org/entity/Q64902524#P1282"
     },
     {
       "key": "aeroway",
       "description": "[Q20977775] air transport infrastructure",
       "doc_url": "http://www.wikidata.org/entity/Q20977775#P13786"
+    },
+    {
+      "key": "aeroway:balloon",
+      "value": "mooring_tower",
+      "description": "[Q557175] mooring mast",
+      "doc_url": "http://www.wikidata.org/entity/Q557175#P1282"
     },
     {
       "key": "aeroway",
@@ -1703,13 +1709,13 @@
     },
     {
       "key": "architect",
-      "value": "Eberling Béla",
+      "value": "Eberling_Béla",
       "description": "[Q47544391] Béla Eberling",
       "doc_url": "http://www.wikidata.org/entity/Q47544391#P1282"
     },
     {
       "key": "architect",
-      "value": "Schodits Lajos",
+      "value": "Schodits_Lajos",
       "description": "[Q47508972] Lajos Schodits",
       "doc_url": "http://www.wikidata.org/entity/Q47508972#P1282"
     },
@@ -1737,7 +1743,7 @@
     },
     {
       "key": "artist_name",
-      "value": "Kolodko Mihály",
+      "value": "Kolodko_Mihály",
       "description": "[Q56525284] Mykhailo Kolodko",
       "doc_url": "http://www.wikidata.org/entity/Q56525284#P1282"
     },
@@ -14156,7 +14162,7 @@
     {
       "key": "memorial",
       "value": "plaque",
-      "description": "[Q721747] commemorative inscription",
+      "description": "[Q721747] commemorative plaque",
       "doc_url": "http://www.wikidata.org/entity/Q721747#P1282"
     },
     {
@@ -15486,7 +15492,7 @@
     {
       "key": "network",
       "value": "BR:AC",
-      "description": "[Q142277309] state highway of Acre",
+      "description": "[Q142277309] rodovia estadual do Acre",
       "doc_url": "http://www.wikidata.org/entity/Q142277309#P1282"
     },
     {
@@ -15618,7 +15624,7 @@
     {
       "key": "network",
       "value": "BR:RS",
-      "description": "[Q142277217] state highway of Rio Grande do Sul",
+      "description": "[Q142277217] rodovia estadual do Rio Grande do Sul",
       "doc_url": "http://www.wikidata.org/entity/Q142277217#P1282"
     },
     {
@@ -24443,6 +24449,12 @@
     },
     {
       "key": "service",
+      "value": "shared_driveway",
+      "description": "[Q142886777] shared driveway",
+      "doc_url": "http://www.wikidata.org/entity/Q142886777#P1282"
+    },
+    {
+      "key": "service",
       "value": "siding",
       "description": "[Q10667400] siding",
       "doc_url": "http://www.wikidata.org/entity/Q10667400#P1282"
@@ -25221,7 +25233,7 @@
     {
       "key": "shop",
       "value": "mobile_phone",
-      "description": "[Q47516435] mobile phone repair shop",
+      "description": "[Q47516435] mobile phone shop",
       "doc_url": "http://www.wikidata.org/entity/Q47516435#P1282"
     },
     {
