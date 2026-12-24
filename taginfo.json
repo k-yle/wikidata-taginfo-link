@@ -11884,6 +11884,12 @@
     },
     {
       "key": "information",
+      "value": "trail_blaze",
+      "description": "[Q1042490] trail marker",
+      "doc_url": "http://www.wikidata.org/entity/Q1042490#P1282"
+    },
+    {
+      "key": "information",
       "value": "visitor_centre",
       "description": "[Q18411786] visitor center",
       "doc_url": "http://www.wikidata.org/entity/Q18411786#P1282"
@@ -15492,7 +15498,7 @@
     {
       "key": "network",
       "value": "BR:AC",
-      "description": "[Q142277309] rodovia estadual do Acre",
+      "description": "[Q142277309] state highway of Acre",
       "doc_url": "http://www.wikidata.org/entity/Q142277309#P1282"
     },
     {
@@ -15624,7 +15630,7 @@
     {
       "key": "network",
       "value": "BR:RS",
-      "description": "[Q142277217] rodovia estadual do Rio Grande do Sul",
+      "description": "[Q142277217] state highway of Rio Grande do Sul",
       "doc_url": "http://www.wikidata.org/entity/Q142277217#P1282"
     },
     {
@@ -17527,8 +17533,20 @@
     {
       "key": "network",
       "value": "TH:motorway",
-      "description": "[Q1829474] Thai motorway network",
+      "description": "[Q1829474] motorways of Thailand",
       "doc_url": "http://www.wikidata.org/entity/Q1829474#P1282"
+    },
+    {
+      "key": "network",
+      "value": "TH:national",
+      "description": "[Q142918019] national highways of Thailand",
+      "doc_url": "http://www.wikidata.org/entity/Q142918019#P1282"
+    },
+    {
+      "key": "network",
+      "value": "TH:rural",
+      "description": "[Q142918891] rural roads of Thailand",
+      "doc_url": "http://www.wikidata.org/entity/Q142918891#P1282"
     },
     {
       "key": "network",
@@ -19417,6 +19435,12 @@
     },
     {
       "key": "operator:wikidata",
+      "value": "Q140771306",
+      "description": "[Q140771306] UV Zrt.",
+      "doc_url": "http://www.wikidata.org/entity/Q140771306#P1282"
+    },
+    {
+      "key": "operator:wikidata",
       "value": "Q142081261",
       "description": "[Q142081261] Bakonyerdő Zrt.",
       "doc_url": "http://www.wikidata.org/entity/Q142081261#P1282"
@@ -19439,6 +19463,12 @@
       "value": "EGERERDŐ Erdészeti Zrt.",
       "description": "[Q138826424] Egererdő Zrt.",
       "doc_url": "http://www.wikidata.org/entity/Q138826424#P1282"
+    },
+    {
+      "key": "operator",
+      "value": "Újpesti Vagyonkezelő Zrt.",
+      "description": "[Q140771306] UV Zrt.",
+      "doc_url": "http://www.wikidata.org/entity/Q140771306#P1282"
     },
     {
       "key": "operator",
