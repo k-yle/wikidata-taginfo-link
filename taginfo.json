@@ -14168,7 +14168,7 @@
     {
       "key": "memorial",
       "value": "plaque",
-      "description": "[Q721747] commemorative plaque",
+      "description": "[Q721747] commemorative inscription",
       "doc_url": "http://www.wikidata.org/entity/Q721747#P1282"
     },
     {
@@ -15141,7 +15141,7 @@
     {
       "key": "natural",
       "value": "ridge",
-      "description": "[Q820144] back of a mountain",
+      "description": "[Q820144] mountain back",
       "doc_url": "http://www.wikidata.org/entity/Q820144#P1282"
     },
     {
@@ -17739,6 +17739,12 @@
       "value": "US:CA:San_Francisco:49_Mile_Scenic_Drive",
       "description": "[Q237360] 49-Mile Scenic Drive",
       "doc_url": "http://www.wikidata.org/entity/Q237360#P1282"
+    },
+    {
+      "key": "network",
+      "value": "US:CA:SF",
+      "description": "[Q142989192] San Francisco Bicycle Route Network",
+      "doc_url": "http://www.wikidata.org/entity/Q142989192#P1282"
     },
     {
       "key": "network",
