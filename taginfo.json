@@ -5171,7 +5171,7 @@
       "key": "contact:facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
     },
     {
       "key": "contact:fax",
@@ -7603,7 +7603,7 @@
       "value": "won",
       "description": "[Q562984] Won Buddhism",
       "doc_url": "http://www.wikidata.org/entity/Q562984#P1282",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Won-Buddhism%20symbol.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/USVA%20Won-Buddhism%20symbol.svg"
     },
     {
       "key": "denomination",
@@ -8619,7 +8619,7 @@
       "key": "facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
     },
     {
       "key": "faculty",
@@ -13498,12 +13498,6 @@
       "value": "planter",
       "description": "[Q2994840] flower garden",
       "doc_url": "http://www.wikidata.org/entity/Q2994840#P1282"
-    },
-    {
-      "key": "man_made",
-      "value": "polder",
-      "description": "[Q106259] polder",
-      "doc_url": "http://www.wikidata.org/entity/Q106259#P1282"
     },
     {
       "key": "man_made",
@@ -20439,6 +20433,12 @@
       "value": "plot",
       "description": "[Q683595] land parcel",
       "doc_url": "http://www.wikidata.org/entity/Q683595#P1282"
+    },
+    {
+      "key": "place",
+      "value": "polder",
+      "description": "[Q106259] polder",
+      "doc_url": "http://www.wikidata.org/entity/Q106259#P1282"
     },
     {
       "key": "place",
@@ -28591,11 +28591,6 @@
       "value": "reservoir",
       "description": "[Q3215290] artificial lake",
       "doc_url": "http://www.wikidata.org/entity/Q3215290#P1282"
-    },
-    {
-      "key": "watermill",
-      "description": "[Q185187] watermill",
-      "doc_url": "http://www.wikidata.org/entity/Q185187#P13786"
     },
     {
       "key": "waterway",
