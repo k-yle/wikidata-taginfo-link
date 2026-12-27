@@ -2335,14 +2335,26 @@
     },
     {
       "key": "bicycle_parking",
-      "description": "[Q1392526] bicycle stand",
-      "doc_url": "http://www.wikidata.org/entity/Q1392526#P13786"
+      "description": "[Q16243822] bicycle parking",
+      "doc_url": "http://www.wikidata.org/entity/Q16243822#P13786"
     },
     {
       "key": "bicycle_parking",
       "value": "building",
       "description": "[Q1151556] bicycle parking station",
       "doc_url": "http://www.wikidata.org/entity/Q1151556#P1282"
+    },
+    {
+      "key": "bicycle_parking",
+      "value": "rack",
+      "description": "[Q143155567] bicycle rack",
+      "doc_url": "http://www.wikidata.org/entity/Q143155567#P1282"
+    },
+    {
+      "key": "bicycle_parking",
+      "value": "stands",
+      "description": "[Q1392526] bicycle stand",
+      "doc_url": "http://www.wikidata.org/entity/Q1392526#P1282"
     },
     {
       "key": "bicycle_parking",
@@ -2360,6 +2372,11 @@
       "key": "bicycle:recumbent",
       "description": "[Q750483] recumbent bicycle",
       "doc_url": "http://www.wikidata.org/entity/Q750483#P13786"
+    },
+    {
+      "key": "bicycle:trailer",
+      "description": "[Q1392524] bicycle trailer",
+      "doc_url": "http://www.wikidata.org/entity/Q1392524#P13786"
     },
     {
       "key": "bicycle",
@@ -4553,6 +4570,11 @@
       "key": "claimed_by",
       "description": "[P1336] territory claimed by",
       "doc_url": "http://www.wikidata.org/entity/P1336#P13786"
+    },
+    {
+      "key": "class:bicycle:trailer",
+      "description": "[Q1392524] bicycle trailer",
+      "doc_url": "http://www.wikidata.org/entity/Q1392524#P13786"
     },
     {
       "key": "climbing:sport",
@@ -6851,7 +6873,7 @@
       "value": "assyrian",
       "description": "[Q203179] Assyrian Church of the East",
       "doc_url": "http://www.wikidata.org/entity/Q203179#P1282",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Assyrian%20Church%20of%20the%20East%20emblem.png"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Emblem%20Assyrische%20des%20Ostens.png"
     },
     {
       "key": "denomination",
@@ -7603,7 +7625,7 @@
       "value": "won",
       "description": "[Q562984] Won Buddhism",
       "doc_url": "http://www.wikidata.org/entity/Q562984#P1282",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/USVA%20Won-Buddhism%20symbol.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Won-Buddhism%20symbol.svg"
     },
     {
       "key": "denomination",
@@ -14162,7 +14184,7 @@
     {
       "key": "memorial",
       "value": "plaque",
-      "description": "[Q721747] commemorative inscription",
+      "description": "[Q721747] commemorative plaque",
       "doc_url": "http://www.wikidata.org/entity/Q721747#P1282"
     },
     {
@@ -15149,12 +15171,6 @@
       "value": "rock",
       "description": "[Q1404150] rock",
       "doc_url": "http://www.wikidata.org/entity/Q1404150#P1282"
-    },
-    {
-      "key": "natural",
-      "value": "rock",
-      "description": "[Q8063] rock",
-      "doc_url": "http://www.wikidata.org/entity/Q8063#P1282"
     },
     {
       "key": "natural",
@@ -22085,6 +22101,23 @@
       "doc_url": "http://www.wikidata.org/entity/Q98940060#P1282"
     },
     {
+      "key": "railway:signal:rack",
+      "description": "[Q143158715] Q143158715",
+      "doc_url": "http://www.wikidata.org/entity/Q143158715#P13786"
+    },
+    {
+      "key": "railway:signal:rack",
+      "value": "CH-FDV:228",
+      "description": "[Q143158291] Anfangssignal für Zahnstangenabschnitt",
+      "doc_url": "http://www.wikidata.org/entity/Q143158291#P1282"
+    },
+    {
+      "key": "railway:signal:rack",
+      "value": "CH-FDV:229",
+      "description": "[Q143158294] Endsignal für Zahnstangenabschnitt",
+      "doc_url": "http://www.wikidata.org/entity/Q143158294#P1282"
+    },
+    {
       "key": "railway:signal:radio",
       "value": "DE-ESO:zugfunk-kanalhinweis",
       "description": "[Q136091519] Zugfunktafel",
@@ -24453,6 +24486,11 @@
       "value": "yes",
       "description": "[Q96983545] cycle repair shop",
       "doc_url": "http://www.wikidata.org/entity/Q96983545#P1282"
+    },
+    {
+      "key": "service:bicycle:trailer",
+      "description": "[Q1392524] bicycle trailer",
+      "doc_url": "http://www.wikidata.org/entity/Q1392524#P13786"
     },
     {
       "key": "service:vehicle:detailing",
@@ -27306,12 +27344,6 @@
     },
     {
       "key": "surface",
-      "value": "limestone",
-      "description": "[Q23757] limestone",
-      "doc_url": "http://www.wikidata.org/entity/Q23757#P1282"
-    },
-    {
-      "key": "surface",
       "value": "mud",
       "description": "[Q170449] mud",
       "doc_url": "http://www.wikidata.org/entity/Q170449#P1282"
@@ -28228,8 +28260,8 @@
     {
       "key": "type",
       "value": "chronology",
-      "description": "[Q67439188] chronology",
-      "doc_url": "http://www.wikidata.org/entity/Q67439188#P1282"
+      "description": "[Q114912920] chronology relation",
+      "doc_url": "http://www.wikidata.org/entity/Q114912920#P1282"
     },
     {
       "key": "type",
@@ -28689,6 +28721,12 @@
     {
       "key": "waterway",
       "value": "river",
+      "description": "[Q1437299] creek",
+      "doc_url": "http://www.wikidata.org/entity/Q1437299#P1282"
+    },
+    {
+      "key": "waterway",
+      "value": "river",
       "description": "[Q4022] river",
       "doc_url": "http://www.wikidata.org/entity/Q4022#P1282"
     },
@@ -28701,8 +28739,8 @@
     {
       "key": "waterway",
       "value": "stream",
-      "description": "[Q47521] stream",
-      "doc_url": "http://www.wikidata.org/entity/Q47521#P1282"
+      "description": "[Q1437299] creek",
+      "doc_url": "http://www.wikidata.org/entity/Q1437299#P1282"
     },
     {
       "key": "waterway",
