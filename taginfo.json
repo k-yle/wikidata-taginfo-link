@@ -1854,6 +1854,11 @@
       "doc_url": "http://www.wikidata.org/entity/Q928357#P1282"
     },
     {
+      "key": "asdf",
+      "description": "[Q4115189] Wikidata Sandbox",
+      "doc_url": "http://www.wikidata.org/entity/Q4115189#P1282"
+    },
+    {
       "key": "ashtray",
       "value": "yes",
       "description": "[Q214488] ashtray",
@@ -2671,6 +2676,12 @@
     },
     {
       "key": "brand:wikidata",
+      "value": "Q136549763",
+      "description": "[Q136549763] Kulcs Patikák",
+      "doc_url": "http://www.wikidata.org/entity/Q136549763#P1282"
+    },
+    {
+      "key": "brand:wikidata",
       "value": "Q138501611",
       "description": "[Q138501611] Herbária",
       "doc_url": "http://www.wikidata.org/entity/Q138501611#P1282"
@@ -2802,6 +2813,12 @@
       "description": "[Q215657] Bajaj Mobility/KTM",
       "doc_url": "http://www.wikidata.org/entity/Q215657#P1282",
       "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/KTM-Logo.svg"
+    },
+    {
+      "key": "brand",
+      "value": "Kulcs Patikák",
+      "description": "[Q136549763] Kulcs Patikák",
+      "doc_url": "http://www.wikidata.org/entity/Q136549763#P1282"
     },
     {
       "key": "brand",
@@ -15522,7 +15539,7 @@
     {
       "key": "network",
       "value": "BR:AC",
-      "description": "[Q142277309] rodovia estadual do Acre",
+      "description": "[Q142277309] state highway of Acre",
       "doc_url": "http://www.wikidata.org/entity/Q142277309#P1282"
     },
     {
@@ -15654,7 +15671,7 @@
     {
       "key": "network",
       "value": "BR:RS",
-      "description": "[Q142277217] rodovia estadual do Rio Grande do Sul",
+      "description": "[Q142277217] state highway of Rio Grande do Sul",
       "doc_url": "http://www.wikidata.org/entity/Q142277217#P1282"
     },
     {
@@ -19162,8 +19179,8 @@
     {
       "key": "office",
       "value": "estate_agent",
-      "description": "[Q519076] real estate agent",
-      "doc_url": "http://www.wikidata.org/entity/Q519076#P1282"
+      "description": "[Q1660104] real estate company",
+      "doc_url": "http://www.wikidata.org/entity/Q1660104#P1282"
     },
     {
       "key": "office",
@@ -19453,6 +19470,24 @@
     },
     {
       "key": "operator:wikidata",
+      "value": "Q111128092",
+      "description": "[Q111128092] Danube–Ipoly National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q111128092#P1282"
+    },
+    {
+      "key": "operator:wikidata",
+      "value": "Q115188409",
+      "description": "[Q115188409] Balaton Uplands National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q115188409#P1282"
+    },
+    {
+      "key": "operator:wikidata",
+      "value": "Q123332882",
+      "description": "[Q123332882] Danube–Drava National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q123332882#P1282"
+    },
+    {
+      "key": "operator:wikidata",
       "value": "Q126538316",
       "description": "[Q126538316] Foxpost",
       "doc_url": "http://www.wikidata.org/entity/Q126538316#P1282",
@@ -19484,10 +19519,58 @@
     },
     {
       "key": "operator:wikidata",
+      "value": "Q142310720",
+      "description": "[Q142310720] Fertő-Hanság National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q142310720#P1282"
+    },
+    {
+      "key": "operator:wikidata",
+      "value": "Q143292574",
+      "description": "[Q143292574] Aggtelek National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q143292574#P1282"
+    },
+    {
+      "key": "operator:wikidata",
+      "value": "Q143292575",
+      "description": "[Q143292575] Bükk National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q143292575#P1282"
+    },
+    {
+      "key": "operator:wikidata",
+      "value": "Q143292577",
+      "description": "[Q143292577] Hortobágy National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q143292577#P1282"
+    },
+    {
+      "key": "operator:wikidata",
+      "value": "Q143292578",
+      "description": "[Q143292578] Kiskunság National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q143292578#P1282"
+    },
+    {
+      "key": "operator:wikidata",
+      "value": "Q143292579",
+      "description": "[Q143292579] Körös–Maros National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q143292579#P1282"
+    },
+    {
+      "key": "operator:wikidata",
+      "value": "Q143292581",
+      "description": "[Q143292581] Őrség National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q143292581#P1282"
+    },
+    {
+      "key": "operator:wikidata",
       "value": "Q145614",
       "description": "[Q145614] Magyar Posta",
       "doc_url": "http://www.wikidata.org/entity/Q145614#P1282",
       "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Magyar%20Posta%20logo.svg"
+    },
+    {
+      "key": "operator",
+      "value": "Aggteleki Nemzeti Park Igazgatóság",
+      "description": "[Q143292574] Aggtelek National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q143292574#P1282"
     },
     {
       "key": "operator",
@@ -19497,9 +19580,39 @@
     },
     {
       "key": "operator",
+      "value": "Balaton-felvidéki Nemzeti Park Igazgatóság",
+      "description": "[Q115188409] Balaton Uplands National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q115188409#P1282"
+    },
+    {
+      "key": "operator",
+      "value": "Bükki Nemzeti Park Igazgatóság",
+      "description": "[Q143292575] Bükk National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q143292575#P1282"
+    },
+    {
+      "key": "operator",
+      "value": "Duna–Dráva Nemzeti Park Igazgatóság",
+      "description": "[Q123332882] Danube–Drava National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q123332882#P1282"
+    },
+    {
+      "key": "operator",
+      "value": "Duna–Ipoly Nemzeti Park Igazgatóság",
+      "description": "[Q111128092] Danube–Ipoly National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q111128092#P1282"
+    },
+    {
+      "key": "operator",
       "value": "EGERERDŐ Erdészeti Zrt.",
       "description": "[Q138826424] Egererdő Zrt.",
       "doc_url": "http://www.wikidata.org/entity/Q138826424#P1282"
+    },
+    {
+      "key": "operator",
+      "value": "Fertő–Hanság Nemzeti Park Igazgatóság",
+      "description": "[Q142310720] Fertő-Hanság National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q142310720#P1282"
     },
     {
       "key": "operator",
@@ -19507,6 +19620,30 @@
       "description": "[Q126538316] Foxpost",
       "doc_url": "http://www.wikidata.org/entity/Q126538316#P1282",
       "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Id6zutmH23.png"
+    },
+    {
+      "key": "operator",
+      "value": "Hortobágyi Nemzeti Park Igazgatóság",
+      "description": "[Q143292577] Hortobágy National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q143292577#P1282"
+    },
+    {
+      "key": "operator",
+      "value": "Kiskunsági Nemzeti Park Igazgatóság",
+      "description": "[Q143292578] Kiskunság National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q143292578#P1282"
+    },
+    {
+      "key": "operator",
+      "value": "Körös–Maros Nemzeti Park Igazgatóság",
+      "description": "[Q143292579] Körös–Maros National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q143292579#P1282"
+    },
+    {
+      "key": "operator",
+      "value": "Őrségi Nemzeti Park Igazgatóság",
+      "description": "[Q143292581] Őrség National Park Directorate",
+      "doc_url": "http://www.wikidata.org/entity/Q143292581#P1282"
     },
     {
       "key": "operator",
