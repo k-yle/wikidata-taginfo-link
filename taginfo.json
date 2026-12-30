@@ -1720,11 +1720,6 @@
       "doc_url": "http://www.wikidata.org/entity/Q47508972#P1282"
     },
     {
-      "key": "area",
-      "description": "[Q11500] area",
-      "doc_url": "http://www.wikidata.org/entity/Q11500#P13786"
-    },
-    {
       "key": "area:highway",
       "value": "traffic_island",
       "description": "[Q6452193] traffic island",
@@ -2718,6 +2713,12 @@
     },
     {
       "key": "brand:wikidata",
+      "value": "Q143362944",
+      "description": "[Q143362944] Velorium",
+      "doc_url": "http://www.wikidata.org/entity/Q143362944#P1282"
+    },
+    {
+      "key": "brand:wikidata",
       "value": "Q145614",
       "description": "[Q145614] Magyar Posta",
       "doc_url": "http://www.wikidata.org/entity/Q145614#P1282",
@@ -2884,6 +2885,12 @@
       "description": "[Q12321004] SPAR express",
       "doc_url": "http://www.wikidata.org/entity/Q12321004#P1282",
       "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/SPAR%20Express%20Horizontal%20Logo.jpg"
+    },
+    {
+      "key": "brand",
+      "value": "Velorium",
+      "description": "[Q143362944] Velorium",
+      "doc_url": "http://www.wikidata.org/entity/Q143362944#P1282"
     },
     {
       "key": "brand",
@@ -5224,7 +5231,7 @@
       "key": "contact:facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
     },
     {
       "key": "contact:fax",
@@ -6904,7 +6911,7 @@
       "value": "assyrian",
       "description": "[Q203179] Assyrian Church of the East",
       "doc_url": "http://www.wikidata.org/entity/Q203179#P1282",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Assyrian%20Church%20of%20the%20East%20emblem.png"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Emblem%20Assyrische%20des%20Ostens.png"
     },
     {
       "key": "denomination",
@@ -9722,7 +9729,7 @@
     },
     {
       "key": "hashtags",
-      "description": "[P2572] hashtag",
+      "description": "[P2572] #",
       "doc_url": "http://www.wikidata.org/entity/P2572#P13786"
     },
     {
@@ -14215,7 +14222,7 @@
     {
       "key": "memorial",
       "value": "plaque",
-      "description": "[Q721747] commemorative plaque",
+      "description": "[Q721747] commemorative inscription",
       "doc_url": "http://www.wikidata.org/entity/Q721747#P1282"
     },
     {
