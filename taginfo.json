@@ -2035,8 +2035,8 @@
     },
     {
       "key": "barrier",
-      "description": "[Q264661] obstacle",
-      "doc_url": "http://www.wikidata.org/entity/Q264661#P13786"
+      "description": "[Q117178036] barrier",
+      "doc_url": "http://www.wikidata.org/entity/Q117178036#P13786"
     },
     {
       "key": "barrier",
@@ -5231,7 +5231,7 @@
       "key": "contact:facebook",
       "description": "[Q355] Facebook",
       "doc_url": "http://www.wikidata.org/entity/Q355#P13786",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Facebook%20logo%20and%20wordmark.svg"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20Facebook%20icon.svg"
     },
     {
       "key": "contact:fax",
@@ -6911,7 +6911,7 @@
       "value": "assyrian",
       "description": "[Q203179] Assyrian Church of the East",
       "doc_url": "http://www.wikidata.org/entity/Q203179#P1282",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Emblem%20Assyrische%20des%20Ostens.png"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Assyrian%20Church%20of%20the%20East%20emblem.png"
     },
     {
       "key": "denomination",
