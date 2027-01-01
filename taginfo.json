@@ -610,12 +610,6 @@
     },
     {
       "key": "amenity",
-      "value": "bus_garage",
-      "description": "[Q1191753] bus garage",
-      "doc_url": "http://www.wikidata.org/entity/Q1191753#P1282"
-    },
-    {
-      "key": "amenity",
       "value": "bus_station",
       "description": "[Q494829] bus station",
       "doc_url": "http://www.wikidata.org/entity/Q494829#P1282"
@@ -7702,8 +7696,9 @@
     },
     {
       "key": "depot",
+      "value": "bus",
       "description": "[Q1191753] bus garage",
-      "doc_url": "http://www.wikidata.org/entity/Q1191753#P13786"
+      "doc_url": "http://www.wikidata.org/entity/Q1191753#P1282"
     },
     {
       "key": "depth",
@@ -11700,12 +11695,6 @@
       "value": "concrete_plant",
       "description": "[Q303506] concrete plant",
       "doc_url": "http://www.wikidata.org/entity/Q303506#P1282"
-    },
-    {
-      "key": "industrial",
-      "value": "depot",
-      "description": "[Q1191753] bus garage",
-      "doc_url": "http://www.wikidata.org/entity/Q1191753#P1282"
     },
     {
       "key": "industrial",
@@ -16174,6 +16163,18 @@
       "value": "CY:national",
       "description": "[Q140733983] state roads in Northern Cyprus",
       "doc_url": "http://www.wikidata.org/entity/Q140733983#P1282"
+    },
+    {
+      "key": "network",
+      "value": "DK:national",
+      "description": "[Q2110275] primary routes in Denmark",
+      "doc_url": "http://www.wikidata.org/entity/Q2110275#P1282"
+    },
+    {
+      "key": "network",
+      "value": "DK:regional",
+      "description": "[Q119367] secondary routes in Denmark",
+      "doc_url": "http://www.wikidata.org/entity/Q119367#P1282"
     },
     {
       "key": "network",
