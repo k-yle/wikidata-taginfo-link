@@ -6905,7 +6905,7 @@
       "value": "assyrian",
       "description": "[Q203179] Assyrian Church of the East",
       "doc_url": "http://www.wikidata.org/entity/Q203179#P1282",
-      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Assyrian%20Church%20of%20the%20East%20emblem.png"
+      "icon_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Emblem%20Assyrische%20des%20Ostens.png"
     },
     {
       "key": "denomination",
@@ -11193,7 +11193,7 @@
     {
       "key": "historic:period",
       "value": "heian",
-      "description": "[Q193292] Heian period",
+      "description": "[Q193292] 平安時代",
       "doc_url": "http://www.wikidata.org/entity/Q193292#P1282"
     },
     {
@@ -13491,7 +13491,7 @@
     {
       "key": "man_made",
       "value": "obelisk",
-      "description": "[Q170980] Obelisk",
+      "description": "[Q170980] obelisk",
       "doc_url": "http://www.wikidata.org/entity/Q170980#P1282"
     },
     {
@@ -15387,6 +15387,12 @@
     },
     {
       "key": "network",
+      "value": "AR:Panam",
+      "description": "[Q87669619] Pan-American Highway in Argentina",
+      "doc_url": "http://www.wikidata.org/entity/Q87669619#P1282"
+    },
+    {
+      "key": "network",
       "value": "AR:provincial",
       "description": "[Q131652120] Provincial road in Argentina",
       "doc_url": "http://www.wikidata.org/entity/Q131652120#P1282"
@@ -15950,6 +15956,12 @@
     },
     {
       "key": "network",
+      "value": "CL:Panam",
+      "description": "[Q143437498] Pan-American Highway in Chile",
+      "doc_url": "http://www.wikidata.org/entity/Q143437498#P1282"
+    },
+    {
+      "key": "network",
       "value": "CL:regional",
       "description": "[Q6114502] regional routes of Chile",
       "doc_url": "http://www.wikidata.org/entity/Q6114502#P1282"
@@ -16145,6 +16157,12 @@
       "value": "co:national",
       "description": "[Q115934346] national highways of Colombia",
       "doc_url": "http://www.wikidata.org/entity/Q115934346#P1282"
+    },
+    {
+      "key": "network",
+      "value": "CO:Panam",
+      "description": "[Q143436420] Pan-American Highway in Colombia",
+      "doc_url": "http://www.wikidata.org/entity/Q143436420#P1282"
     },
     {
       "key": "network",
@@ -17376,6 +17394,12 @@
     },
     {
       "key": "network",
+      "value": "PA:Panam",
+      "description": "[Q143435772] Pan-American Highway in Panama",
+      "doc_url": "http://www.wikidata.org/entity/Q143435772#P1282"
+    },
+    {
+      "key": "network",
       "value": "PE:departmental:AN",
       "description": "[Q134787491] Ancash Department routes",
       "doc_url": "http://www.wikidata.org/entity/Q134787491#P1282"
@@ -17427,6 +17451,12 @@
       "value": "PE:national",
       "description": "[Q130787703] National System of Highways",
       "doc_url": "http://www.wikidata.org/entity/Q130787703#P1282"
+    },
+    {
+      "key": "network",
+      "value": "PE:Panam",
+      "description": "[Q143437141] Pan-American Highway in Peru",
+      "doc_url": "http://www.wikidata.org/entity/Q143437141#P1282"
     },
     {
       "key": "network",
